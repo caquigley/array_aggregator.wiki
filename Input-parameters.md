@@ -132,6 +132,7 @@ This section defines aspects of the STA/LTA trigger used for determining array a
 * _Examples:_ 1, 5
 
 ## FK
+This section goes over FK specific input parameters. This parameters follow the [Obspy](https://docs.obspy.org/packages/autogen/obspy.signal.array_analysis.array_processing.html#obspy.signal.array_analysis.array_processing) FK array processing routine. 
 ### sll_x (_float_)
 * Lower limit of the slowness grid in x.
 * _Examples:_ -1.0
@@ -161,6 +162,7 @@ This section defines aspects of the STA/LTA trigger used for determining array a
 * _Examples:_ 0
 
 ## Plots
+Different plots for viewing the data. The maps are made using [Pygmt](https://www.pygmt.org/latest/).
 ### earthquake_map (_bool_)
 * Whether or not to plot the earthquake map of events used.
 * _Examples:_ true, false
