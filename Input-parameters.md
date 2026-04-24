@@ -83,14 +83,14 @@ This section specifies aspects of the array analysis to be performed.
 * Specifies what array algorithm to use options are: "ls", "lts", "fk".
 * _Examples:_ "LS", "LTS", "FK"
 ### freq_min (_float_)
-* Minimum frequency used for bandpass filter prior to array analysis (Hz).
-* _Examples:_ 2, 8.6
+* Minimum frequency used for bandpass filter prior to array analysis (Hz). If wanting to test several frequency bands at once, use a list. List should be same length as freq_max.
+* _Examples:_ 2, 8.6, [0.1,0.5,1]
 ### freq_max (_float_)
-* Maximum frequency used for bandpass filter prior to array analysis (Hz).
-* _Examples:_ 10, 20
+* Maximum frequency used for bandpass filter prior to array analysis (Hz). If wanting to test multiple frequency bands at once, use a list. List should be same length as freq_min.
+* _Examples:_ 10, 20,  [10,15,20]
 ### window_length (_float_)
-* Length of window to do array analysis over (seconds).
-* _Examples:_ 0.5, 4
+* Length of window to do array analysis over (seconds). If wanting to test multiple window lengths at once, use a list.
+* _Examples:_ 0.5, 4, [0.5, 1, 2]
 ### window_step (_float_)
 * Step between array analysis windows (seconds). Value should be less than the window length to allow for overlap.
 * _Examples:_ 0.25, 0.5
