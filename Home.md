@@ -4,6 +4,6 @@ On this wiki you will find:
 * Motivation
 * Installation
 * Example dataset
-* Input parameters
+* [Input parameters](https://github.com/caquigley/array_aggregator/wiki/Input-parameters)
 
 
