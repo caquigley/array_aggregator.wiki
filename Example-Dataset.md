@@ -29,6 +29,15 @@ The file is set up to return 5 plots:
 * Slowness error plotted in map view. Vectors indicate whether it's a positive or negative slowness error (positive = up, negative = down). The length corresponds to the amount of error.
 
 Below are what the plots should look like if using the provided parameter file.
+**Earthquake Map**
+![alt](url)
+**Backazimuth error**
+
+**Slowness error**
+
+**Slowness error: Map view**
+
+**Slowness error: Map view**
 
 
 
