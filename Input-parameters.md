@@ -101,7 +101,7 @@ This section specifies aspects of the array analysis to be performed.
 ## Trigger
 This section defines aspects of the STA/LTA trigger used for determining array analysis window.
 ### timing (_str_)
-* How to determine where to do array analysis. Options: 'trigger' (uses STA/LTA trigger as indicator to start array analysis window); 'power' (power is not working right now.)
+* How to determine where to do array analysis. Options: 'trigger': uses STA/LTA trigger as indicator to start array analysis window; 'power': picks out the max mdccm/absolute power from the p-tolerance window.
 * _Examples:_ 'trigger', 'power'
 ### ptolerance (_float_)
 * Seconds around the expected p-arrival to try and associate groups of STA/LTA triggers. The value input is a +/- value. For example, a value of 5 will mean trigger groups will be searched in a 10s window centered on the expected p-arrival.
